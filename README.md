@@ -1,0 +1,1 @@
+# TCC8050_Android_10_HIDL
